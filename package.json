@@ -12,7 +12,7 @@
     "bin",
     "plugins"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Ezhil948",
   "repository": {
     "type": "git",
