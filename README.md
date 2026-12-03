@@ -84,4 +84,4 @@ acb prompt <cmd>               # path | show | init | edit | reset
 
 ## License
 
-MIT
+Apache-2.0
